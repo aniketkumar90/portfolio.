@@ -51,7 +51,9 @@ export function Hero() {
             </a>
             <a
               href={profile.resumeUrl}
-              download
+              download="Aniket_Kumar_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="neo-btn border-pink-400/40 text-pink-200 hover:text-white"
             >
               Download Resume

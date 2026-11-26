@@ -34,7 +34,13 @@ export function Contact() {
           <h3 className="mt-8 text-3xl font-bold text-white">Let's Connect</h3>
           <div className="mt-6 space-y-4 text-pink-50/90">
             <p>
-              <span className="font-semibold text-white">Email:</span> {profile.email}
+              <span className="font-semibold text-white">Email:</span>{" "}
+              <a
+                className="text-cyan-200 hover:underline break-all"
+                href={`mailto:${profile.email}`}
+              >
+                {profile.email}
+              </a>
             </p>
             <p>
               <span className="font-semibold text-white">WhatsApp / Phone:</span>{" "}

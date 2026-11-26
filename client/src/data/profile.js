@@ -1,13 +1,13 @@
 export const profile = {
   name: "Aniket Kumar",
   role: "Full Stack Developer (MERN)",
-  location: "Greater Noida, Uttar Pradesh, India",
+  location: "New Delhi, India",
   email: "aniketkumar2018ak@gmail.com",
   phone: "+91 9525971964",
   tagline: "Crafting scalable, high-performance web applications with React, Node.js & modern full-stack architectures.",
   about:
     "Entry-level Full Stack Developer with expertise in HTML, CSS, JavaScript, React.js, Tailwind CSS, Node.js, Express.js, MongoDB, PHP, and SQL. Familiar with building dynamic websites, integrating front-end and back-end functionality, and delivering production-ready web solutions.",
-  resumeUrl: "/resume/Aniket_Kumar_.docx",
+  resumeUrl: "/resume/Aniket_Kumar_.pdf",
   socials: {
     linkedin: "https://www.linkedin.com/in/aniketkumar90",
     github: "https://github.com/aniketkumar90",
@@ -32,25 +32,25 @@ export const skills = [
 
 export const experience = [
   {
-    title: "MERN Developer Intern",
+    title: "Full Stack Devloper",
     org: "Addymize Web Solution",
-    period: "Recent",
+    period: "Current",
     points: [
       "Worked on full-stack web development using React.js, Tailwind CSS, Node.js, Express.js, and MongoDB.",
       "Developed responsive user interfaces and integrated frontend components with backend APIs.",
       "Designed and managed MongoDB schemas for storing and manipulating application data.",
     ],
   },
-  {
-    title: "SEO Intern",
-    org: "IMTS Institute",
-    period: "Feb 2026 - Apr 2026",
-    points: [
-      "Assisted in on-page and off-page SEO strategies to improve website search rankings.",
-      "Conducted keyword research and implemented SEO best practices across web content.",
-      "Collaborated on web content workflows utilizing WordPress and PHP.",
-    ],
-  },
+  // {
+  //   title: "SEO Intern",
+  //   org: "IMTS Institute",
+  //   period: "Feb 2026 - Apr 2026",
+  //   points: [
+  //     "Assisted in on-page and off-page SEO strategies to improve website search rankings.",
+  //     "Conducted keyword research and implemented SEO best practices across web content.",
+  //     "Collaborated on web content workflows utilizing WordPress and PHP.",
+  //   ],
+  // },
 ];
 
 export const education = [

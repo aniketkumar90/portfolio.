@@ -5,7 +5,7 @@ export const ASSETS = {
     realEstate: '/projects/real-estate.png',
     relaymart: '/projects/relaymart.png',
   },
-  resume: '/resume/aniket-kumar-resume.pdf'
+  resume: '/resume/Aniket_Kumar_.pdf'
 };
 
 export default ASSETS;

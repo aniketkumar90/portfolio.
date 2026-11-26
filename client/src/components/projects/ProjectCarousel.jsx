@@ -81,39 +81,7 @@ export function ProjectCarousel() {
       </div>
 
       {/* ================= BOTTOM NAVIGATION CONTROLS ================= */}
-      <div className="mx-auto mt-7 max-w-6xl xl:max-w-7xl w-full flex flex-col sm:flex-row items-center justify-between gap-4 px-3">
-        {/* Pagination indicators */}
-        <div className="flex items-center gap-2 sm:gap-3">
-          {projects.map((p, i) => (
-            <button
-              key={p.title}
-              onClick={() => handleSelect(i)}
-              aria-label={`Go to project ${i + 1}: ${p.title}`}
-              className={`group flex items-center gap-2.5 px-3.5 py-1.5 rounded-full transition-all duration-300 cursor-pointer ${
-                i === index
-                  ? "bg-purple-600/30 border border-purple-400/80 text-white shadow-[0_0_15px_rgba(168,85,247,0.3)]"
-                  : "bg-white/5 border border-white/10 text-white/50 hover:border-white/30 hover:text-white"
-              }`}
-            >
-              <span
-                className={`h-2 rounded-full transition-all duration-300 ${
-                  i === index
-                    ? "bg-purple-400 shadow-[0_0_8px_rgba(192,132,252,0.9)] w-4"
-                    : "bg-white/30 w-2"
-                }`}
-              />
-              <span className="text-xs font-mono">{String(i + 1).padStart(2, "0")}</span>
-              <span
-                className={`text-xs hidden md:inline ${
-                  i === index ? "text-white font-medium" : "text-white/60"
-                }`}
-              >
-                {p.title}
-              </span>
-            </button>
-          ))}
-        </div>
-
+      <div className="mx-auto mt-7 max-w-6xl xl:max-w-7xl w-full flex items-center justify-center gap-4 px-3">
         {/* Previous / Next Arrows and Counter */}
         <div className="flex items-center gap-2">
           <button

@@ -19,22 +19,25 @@ export function ProjectNextCard({ project, index, total, direction = 0, onClick 
 
   const nextCardVariants = {
     enter: (dir) => ({
-      x: dir > 0 ? 35 : dir < 0 ? -35 : 0,
+      x: dir > 0 ? 70 : dir < 0 ? -70 : 0,
+      scale: 0.88,
       opacity: 0,
     }),
     center: {
       x: 0,
+      scale: 1,
       opacity: 1,
       transition: {
-        duration: 0.6,
-        ease: [0.25, 1, 0.5, 1],
+        duration: 0.55,
+        ease: [0.16, 1, 0.3, 1],
       },
     },
     exit: (dir) => ({
-      x: dir > 0 ? -35 : dir < 0 ? 35 : 0,
+      x: dir > 0 ? -60 : dir < 0 ? 60 : 0,
+      scale: 0.88,
       opacity: 0,
       transition: {
-        duration: 0.5,
+        duration: 0.35,
         ease: [0.25, 1, 0.5, 1],
       },
     }),

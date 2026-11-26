@@ -13,7 +13,7 @@ export function About() {
     {
       title: "Experience & Roles",
       description:
-        "MERN Developer Intern at Addymize Web Solution and SEO Intern at IMTS Institute, delivering responsive web interfaces and dynamic apps.",
+        "MERN Developer at Addymize Web Solution and SEO Intern at IMTS Institute, delivering responsive web interfaces and dynamic apps.",
       chips: ["Addymize", "React.js", "Node.js", "MongoDB"],
     },
     {
@@ -120,11 +120,10 @@ export function About() {
                 key={i}
                 onClick={() => setIndex(i)}
                 aria-label={`Go to slide ${i + 1}`}
-                className={`h-2.5 rounded-full transition-all duration-300 ${
-                  i === index
+                className={`h-2.5 rounded-full transition-all duration-300 ${i === index
                     ? "w-8 bg-cyan-300 shadow-[0_0_12px_rgba(103,232,249,0.8)]"
                     : "w-2.5 bg-pink-100/40 hover:bg-pink-100/70"
-                }`}
+                  }`}
               />
             ))}
           </div>

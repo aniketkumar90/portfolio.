@@ -8,7 +8,7 @@ export function Footer() {
     <footer className="relative z-10 border-t border-cyan-400/20 bg-slate-950/80 py-8 text-center text-sm text-slate-400">
       <div className="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p className="font-mono text-xs text-neutral-400">
-          © {year} {profile.name}. All rights reserved.
+          © {year} {profile.name}.
         </p>
 
         <div className="flex items-center gap-6">

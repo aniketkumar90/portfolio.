@@ -5,7 +5,7 @@ export function Stats() {
   return (
     <section className="relative z-10 mt-4 md:mt-6">
       <div className="stats-strip grid grid-cols-2 md:grid-cols-4 gap-5">
-        <Stat value="2+" label="Years Building" />
+        <Stat value="1" label="Years Building" />
         <Stat value="12+" label="Core Skills" />
         <Stat value="3" label="Certifications" />
         <Stat value={profile.location.split(",")[0]} label="Current Base" />

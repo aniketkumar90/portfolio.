@@ -1,3 +1,4 @@
+import mongoose from "mongoose";
 import jwt from "jsonwebtoken";
 import User from "../models/User.js";
 
@@ -22,26 +23,28 @@ export const login = async (req, res, next) => {
       });
     }
 
-    // Check MongoDB user by username OR email (case-insensitively)
-    const user = await User.findOne({
-      $or: [
-        { username: identifier },
-        { email: identifier.toLowerCase() },
-        { username: identifier.toLowerCase() },
-      ],
-    });
-
-    if (user && (await user.matchPassword(password))) {
-      return res.json({
-        success: true,
-        user: {
-          _id: user._id,
-          username: user.username,
-          email: user.email,
-          role: user.role,
-        },
-        token: generateToken(user._id),
+    // Check MongoDB user by username OR email (case-insensitively) if DB connected
+    if (mongoose.connection.readyState === 1) {
+      const user = await User.findOne({
+        $or: [
+          { username: identifier },
+          { email: identifier.toLowerCase() },
+          { username: identifier.toLowerCase() },
+        ],
       });
+
+      if (user && (await user.matchPassword(password))) {
+        return res.json({
+          success: true,
+          user: {
+            _id: user._id,
+            username: user.username,
+            email: user.email,
+            role: user.role,
+          },
+          token: generateToken(user._id),
+        });
+      }
     }
 
     // Fallback dev admin credentials

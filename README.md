@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Aniket Kumar - Full-Stack Developer Portfolio
 
 Cyber-aesthetic, high-performance portfolio featuring interactive 3D parallax laptop showcases, horizontal project carousels, full-stack REST API, Cloudinary integration, and MongoDB persistence.
@@ -94,6 +93,3 @@ npm run server:dev
 # Test production build
 npm run client:build
 ```
-=======
-# portfolio
->>>>>>> 73bab9339ae8dce94b98ad6dc492510a97a5516d

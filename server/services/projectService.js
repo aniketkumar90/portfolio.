@@ -1,3 +1,4 @@
+import mongoose from "mongoose";
 import Project from "../models/Project.js";
 
 // Baseline initial projects
@@ -38,6 +39,9 @@ export const seedProjects = [
 ];
 
 export const getAllProjectsService = async () => {
+  if (mongoose.connection.readyState !== 1) {
+    return seedProjects;
+  }
   try {
     let projects = await Project.find().sort({ order: 1, createdAt: -1 });
     if (!projects || projects.length === 0) {
@@ -52,6 +56,9 @@ export const getAllProjectsService = async () => {
 };
 
 export const getProjectByIdService = async (id) => {
+  if (mongoose.connection.readyState !== 1) {
+    return seedProjects.find((p) => p._id === id || p.title === id) || null;
+  }
   try {
     return await Project.findById(id);
   } catch (error) {

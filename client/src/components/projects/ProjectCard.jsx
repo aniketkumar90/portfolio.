@@ -54,29 +54,41 @@ export function ProjectCard({ project, direction = 0, onNext, onPrev }) {
 
   const mainCardVariants = {
     enter: (dir) => ({
-      x: dir > 0 ? 55 : dir < 0 ? -55 : 0,
+      x: dir > 0 ? 130 : dir < 0 ? -130 : 0,
+      scale: 0.78,
       opacity: 0,
     }),
     center: {
       x: 0,
+      scale: 1,
       opacity: 1,
       transition: {
         duration: 0.6,
-        ease: [0.25, 1, 0.5, 1],
+        ease: [0.16, 1, 0.3, 1],
       },
     },
     exit: (dir) => ({
-      x: dir > 0 ? -55 : dir < 0 ? 55 : 0,
+      x: dir > 0 ? -110 : dir < 0 ? 110 : 0,
+      scale: 0.78,
       opacity: 0,
       transition: {
-        duration: 0.5,
+        duration: 0.38,
         ease: [0.25, 1, 0.5, 1],
       },
     }),
   };
 
   return (
-    <div ref={cardRef} className="w-full md:w-[76%] lg:w-[78%] shrink-0 relative flex flex-col mx-auto">
+    <motion.div
+      ref={cardRef}
+      key={project.title}
+      custom={direction}
+      variants={mainCardVariants}
+      initial="enter"
+      animate="center"
+      exit="exit"
+      className="w-full md:w-[76%] lg:w-[78%] shrink-0 relative flex flex-col mx-auto origin-center"
+    >
       {/* Ambient Glow Aura around Card Sides (Auto-active when in MID of phone view, hover on desktop) */}
       <div
         className="absolute -inset-2.5 sm:-inset-4 rounded-[2.2rem] bg-gradient-to-r from-purple-600/70 via-fuchsia-600/60 to-indigo-600/70 blur-3xl pointer-events-none transition-all duration-700 ease-out"
@@ -86,13 +98,7 @@ export function ProjectCard({ project, direction = 0, onNext, onPrev }) {
         }}
       />
 
-      <motion.article
-        key={project.title}
-        custom={direction}
-        variants={mainCardVariants}
-        initial="enter"
-        animate="center"
-        exit="exit"
+      <article
         onTouchStart={handleTouchStart}
         onTouchEnd={handleTouchEnd}
         onMouseEnter={() => setIsHovered(true)}
@@ -168,8 +174,8 @@ export function ProjectCard({ project, direction = 0, onNext, onPrev }) {
             />
           </div>
         </div>
-      </motion.article>
-    </div>
+      </article>
+    </motion.div>
   );
 }
 
